@@ -31,7 +31,6 @@
     a { color: inherit; text-decoration: none; }
     .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
 
-    /* Navbar */
     header {
       position: sticky; top: 0; z-index: 100;
       background: rgba(11, 25, 44, 0.92);
@@ -58,7 +57,6 @@
     .btn-outline { background: transparent; color: var(--text-main); border: 1px solid var(--border); }
     .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* Hero */
     .hero {
       padding: 84px 0 68px;
       background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.14), transparent 55%);
@@ -91,13 +89,11 @@
     .metric-card strong { display: block; font-size: 1.65rem; color: var(--accent); margin-bottom: 4px; }
     .metric-card span { font-size: 0.88rem; color: var(--text-muted); }
 
-    /* Sections */
     section { padding: 76px 0; border-bottom: 1px solid var(--border); }
     .section-header { max-width: 720px; margin-bottom: 44px; }
     .section-header h2 { font-size: 2rem; font-weight: 800; margin-bottom: 12px; }
     .section-header p { color: var(--text-muted); font-size: 1.02rem; }
 
-    /* Modules Grid */
     .grid-4 {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 20px;
@@ -115,7 +111,6 @@
     .card h3 { font-size: 1.12rem; margin-bottom: 10px; }
     .card p { font-size: 0.92rem; color: var(--text-muted); }
 
-    /* Interactive ROI Calculator */
     .calc-box {
       background: var(--bg-secondary); border: 1px solid var(--border);
       border-radius: 18px; padding: 32px;
@@ -134,7 +129,6 @@
     .calc-results small { display: block; color: var(--text-muted); font-size: 0.85rem; }
     .calc-results strong { font-size: 1.75rem; color: var(--accent); }
 
-    /* Pricing & Engagement */
     .pricing-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 24px;
@@ -153,7 +147,6 @@
     .price-list li { padding: 8px 0; color: var(--text-muted); font-size: 0.93rem; border-bottom: 1px solid rgba(148, 163, 184, 0.1); }
     .price-list li::before { content: "✔ "; color: var(--accent); font-weight: 700; }
 
-    /* Footer */
     footer { padding: 48px 0; color: var(--text-muted); font-size: 0.9rem; }
     .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
@@ -167,7 +160,6 @@
 </head>
 <body>
 
-  <!-- Navigation -->
   <header>
     <div class="container nav">
       <a href="#" class="brand">
@@ -186,10 +178,9 @@
     </div>
   </header>
 
-  <!-- Hero -->
   <div class="hero">
     <div class="container">
-      <div class="badge">BY TWEVIX Z LTD • KIGALI, RWANDA & GLOBAL</div>
+      <div class="badge">BY TWEVIX Z LTD • KIGALI, RWANDA &amp; GLOBAL</div>
       <h1>Stop Post-Harvest Spoilage &amp; Blind Intake With <em>Auditable Agro AI</em></h1>
       <p>
         Built for agricultural cooperatives, cold-chain packhouses, agribusinesses, and development partners.
@@ -226,7 +217,6 @@
     </div>
   </div>
 
-  <!-- 8 Intelligence Modules -->
   <section id="modules">
     <div class="container">
       <div class="section-header">
@@ -235,3 +225,6 @@
       </div>
 
       <div class="grid-4">
+        <div class="card">
+          <span class="card-tag">ENGINE 00</span>
+          <h3>Zero-Trust Farmer PII &amp; Hygiene Gate</h3>
