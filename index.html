@@ -24,6 +24,23 @@
     .nav-links a { color: var(--muted); text-decoration: none; }
     .nav-links a:hover { color: var(--text); }
     @media (max-width: 768px) { .nav-links { display: none; } }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
+    .pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.35); color: #38BDF8; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.6px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 14px; margin: 26px 0 22px; }
+    .btn-gold { background: #F59E0B; color: #0B192C; padding: 13px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; display: inline-block; }
+    .btn-dark { background: #112240; color: #F8FAFC; padding: 13px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; border: 1px solid #1e3a5f; display: inline-block; }
+    .trust-row { font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 14px; }
+    .term-card { background: #0F213B; border: 1px solid #1e3a5f; border-radius: 18px; padding: 22px; box-shadow: 0 20px 45px rgba(0,0,0,0.35); }
+    .term-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    .dots { display: flex; gap: 7px; align-items: center; font-family: monospace; font-size: 0.85rem; color: var(--muted); }
+    .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+    .live-pill { background: rgba(16,185,129,0.15); color: #10B981; border: 1px solid rgba(16,185,129,0.4); padding: 4px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; }
+    .term-box { background: #0B192C; border: 1px solid #1e3a5f; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
+    .term-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid rgba(30,58,95,0.6); font-size: 0.88rem; }
+    .term-row:last-child { border-bottom: none; }
+    .pulse-bar { background: #0B192C; border: 1px solid #1e3a5f; border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; font-family: monospace; font-size: 0.8rem; color: var(--muted); margin-bottom: 16px; }
+    .btn-cyan { background: #0284C7; color: #F8FAFC; width: 100%; text-align: center; padding: 13px; border-radius: 10px; font-weight: 700; text-decoration: none; display: block; }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
 
   </style>
 </head>
@@ -35,17 +52,46 @@
       <a href="#pricing">Pricing</a>
       <a href="https://twevix.com" target="_blank">Verify on Pulse ↗</a>
     </nav>
-    <a class="btn" href="https://streamlit.app" target="_blank">Launch App →</a>
+    <a class="btn" href="https://twevix-agro.streamlit.app/" target="_blank">Launch App →</a>
   </div></header>
 
-  <div class="wrap hero">
-    <span style="color:var(--accent);font-weight:700;">🌾 APPLIED AGRITECH + COLD-CHAIN TELEMETRY • UK &amp; RWANDA</span>
-    <h1>Stop Post-Harvest Spoilage With <span style="color:var(--accent)">Auditable Agro AI</span></h1>
-    <p class="muted">14-day harvest intake forecasting, cold-room anomaly detection, smallholder equity audits, and 8-language farmer NLP with SHA-256 verification on TWEVIX PULSE™.</p>
-    <a class="btn" href="
-https://twevix-agro.streamlit.app/
-" target="_blank">Launch Twevix Agro™ App →</a>
+    <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill">PROPRIETARY AGRITECH &amp; COLD-CHAIN DECISION-INTELLIGENCE</span>
+        <h1>Turn Cooperative Harvests Into <span style="color:#38BDF8">Predictive Yield &amp; Spoilage</span> Intelligence</h1>
+        <p class="muted">No-code cloud diagnostic architecture empowering agricultural cooperatives, cold-chain packhouses, and agribusinesses across East Africa and globally to prevent post-harvest spoilage, forecast intake, and audit smallholder equity.</p>
+        <div class="hero-btns">
+          <a class="btn-gold" href="https://streamlit.app" target="_blank">Launch Agro Diagnostic OS →</a>
+          <a class="btn-dark" href="#pricing">👥 Book 30-Day Paid Diagnostic</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Zero Raw Farmer PII</span>
+          <span>• ✓ Instant CSV / Excel Ingestion</span>
+          <span>• ✓ SHA-256 Audited on TWEVIX PULSE™</span>
+        </div>
+      </div>
+
+      <div class="term-card">
+        <div class="term-top">
+          <div class="dots"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#F59E0B"></span><span class="dot" style="background:#10B981"></span>&nbsp;twevix-agro-diagnostic-os</div>
+          <span class="live-pill">• 8 ENGINES LIVE</span>
+        </div>
+        <div class="term-box">
+          <div class="term-row"><span class="muted">Engine 00 • Zero-Trust Gate:</span><strong style="color:#38BDF8">PII &amp; MoMo Scrubber</strong></div>
+          <div class="term-row"><span class="muted">Engine 01 • Intake Forecaster:</span><strong style="color:#10B981">14-Day Cold-Chain Load</strong></div>
+          <div class="term-row"><span class="muted">Engine 02 • Spoilage Auditor:</span><strong style="color:#F59E0B">&gt;8°C &amp; Price Outliers</strong></div>
+          <div class="term-row"><span class="muted">Engine 03–05 • Equity &amp; NLP:</span><strong style="color:#38BDF8">80% Rule + 8 Languages</strong></div>
+        </div>
+        <div class="pulse-bar">
+          <span>SHA-256: TVX-AGRO-2026-8F2A...C419</span>
+          <a href="https://twevix.com" target="_blank" style="color:#10B981;font-weight:700;text-decoration:none;">✓ Verify on Pulse ↗</a>
+        </div>
+        <a class="btn-cyan" href="https://streamlit.app" target="_blank">Open Live Agro Diagnostic OS →</a>
+      </div>
+    </div>
   </div>
+
   <div class="wrap">
     <div class="section-header"><h2>Eight Intelligence Engines Powering Twevix Agro™</h2><p class="muted">Zero raw farmer PII stored. Every run issues a verifiable TVX-AGRO SHA-256 receipt.</p></div>
     <div class="grid">
