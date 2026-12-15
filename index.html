@@ -43,6 +43,11 @@
     .pulse-bar { background: #0B192C; border: 1px solid #1e3a5f; border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; font-family: monospace; font-size: 0.8rem; color: var(--muted); margin-bottom: 16px; }
     .btn-cyan { background: #0284C7; color: #F8FAFC; width: 100%; text-align: center; padding: 13px; border-radius: 10px; font-weight: 700; text-decoration: none; display: block; }
     @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
+    .light-band { background: #F8FAFC; color: #0B192C; padding: 64px 0; border-bottom: 1px solid #E2E8F0; }
+    .light-band .section-header { margin-top: 0; }
+    .light-band .section-header p { color: #475569; }
+    .light-band .box { background: #112240; color: #F8FAFC; border: 1px solid #1e3a5f; }
+    .light-band .box .muted { color: #94A3B8; }
 
   </style>
 </head>
@@ -94,8 +99,9 @@
     </div>
   </div>
 
-  <div class="wrap">
-    <div class="section-header"><h2>Eight Intelligence Engines Powering Twevix Agro™</h2><p class="muted">Zero raw farmer PII stored. Every run issues a verifiable TVX-AGRO SHA-256 receipt.</p></div>
+  <section class="light-band">
+    <div class="wrap">
+      <div id="modules" class="section-header"><h2>Eight Intelligence Engines Powering Twevix Agro™</h2><p class="muted">Zero raw farmer PII stored. Every run issues a verifiable TVX-AGRO SHA-256 receipt.</p></div>
     <div class="grid">
       <div class="box"><h3>0. Zero-Trust PII Gate</h3><p class="muted">Redacts farmer names, NIDs, and MoMo numbers while cleaning harvest CSVs.</p></div>
       <div class="box"><h3>1. 14-Day Intake Forecaster</h3><p class="muted">Predicts daily packhouse volume, cold-room overflow, and reefer trucks needed.</p></div>
@@ -106,10 +112,15 @@
       <div class="box"><h3>6. Cooperative ROI Calculator</h3><p class="muted">Calculates annual post-harvest value saved in RWF from tonnage and loss reduction.</p></div>
       <div class="box"><h3>7. Schemas &amp; Pulse Receipts</h3><p class="muted">Standardized CSV templates and cryptographic TVX-AGRO audit receipts.</p></div>
     </div>
-    <div class="section-header"><h2>30-Day Paid Diagnostic &amp; Deployment</h2><p class="muted">Start with a bounded 30-day check using one de-identified harvest or cold-chain export.</p></div>
+          </div>
+  </section>
+
+  <div class="wrap">
+
+    <div id="pricing" class="section-header"><h2>30-Day Paid Diagnostic &amp; Deployment</h2><p class="muted">Start with a bounded 30-day check using one de-identified harvest or cold-chain export.</p></div>
     <div class="grid">
-      <div class="box"><h3>Interactive Demo — 0 RWF</h3><p class="muted">Explore all 8 Agro AI engines on synthetic fixtures and download CSV templates.</p><a class="btn" href="https://twevix-agro.streamlit.app/
-" target="_blank">Open Live Demo →</a></div>
+      <div class="box"><h3>Interactive Demo — 0 RWF</h3><p class="muted">Explore all 8 Agro AI engines on synthetic fixtures and download CSV templates.</p><a class="btn" href="https://streamlit.app" target="_blank">Open Live Demo →</a></div>
+
       <div class="box" style="border:2px solid var(--accent);"><h3>Twevix Agro™ — 500,000 RWF / 30 days</h3><p class="muted">Continue Day 31 at 200,000 RWF/mo (200k credited). Includes full CSV audit &amp; Pulse receipts.</p><a class="btn" style="background:#F59E0B;width:100%;text-align:center;" href="YOUR_GOOGLE_FORM_URL" target="_blank">Request Diagnostic Invoice</a><p class="muted" style="text-align:center;margin-top:10px;">Or email <a href="mailto:agro@twevix.com" style="color:var(--text);font-weight:700;">agro@twevix.com</a> directly.</p></div>
     </div>
   </div>
